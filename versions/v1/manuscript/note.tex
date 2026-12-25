@@ -1,0 +1,312 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\usepackage{fontspec}
+\newfontfamily\cyrillic{LibertinusSerif-Regular.otf}
+\hypersetup{pdftitle={Optimal starting points for the skew-line locus in Smarandache's two-sphere problem},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Euclidean geometry; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Optimal starting points for the skew-line locus in Smarandache's two-sphere problem}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{24 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the skew case of Smarandache's Open Problem~9.2 (arXiv:1003.2153v4,
+PDF p.~11), a test for tangency and coplanarity gives the locus as
+a sphere minus its two axial poles. The sphere contains the common
+circle, and its center divides the segment of centers in the prescribed
+positive ratio. For attainable targets outside the common section,
+we characterize every pair of starting points that suffices. In dimension
+$d\ge3$ the minimum number of fixed starts is two, three or $d$.
+We also determine the minimum when the same starts must work for
+every positive ratio.
+\end{abstract}
+
+\section{The locus and the choice of starting points}
+
+Two spheres with centers $O_1,O_2$ meet in a circle $C$. A line through
+$A\in C$ meets them again at $M_1,M_2$. After considering lines coplanar
+with the axis $O_1O_2$, Smarandache ends Open Problem~9.2
+\cite[PDF p.~11]{sm} with the request
+\begin{quote}
+\textquotedblleft The locus has to be investigated for the case when $M_1M_2$ and
+$O_1O_2$ are in different planes.\textquotedblright
+\end{quote}
+We take this to mean that the two lines lie in no common affine plane.
+The locus for internal division of $M_1M_2$ in a fixed positive ratio
+omits both poles and retains the whole circle $C$.
+On $C$ the starting point is forced. Elsewhere one can choose a small
+set of starting points before seeing the target.
+
+\begin{theorem}\label{main}
+In Euclidean space of dimension $d\ge3$, let two spheres with distinct
+centers $O_1,O_2$ intersect in a $(d-2)$-sphere $C$ of positive radius.
+For $k>0$ put
+\[
+ O=\frac{O_1+kO_2}{1+k},\qquad R=|OB|\quad(B\in C),\qquad
+ D=\max_{i=1,2}|OO_i|.
+\]
+Let $S$ be the sphere of center $O$ and radius $R$, and $L$ the line of
+centers. From $A\in C$ draw a line skew to $L$ meeting the spheres
+again at $M_1,M_2$, respectively, with $A,M_1,M_2$ pairwise distinct.
+The locus of the internal division point $M$ satisfying
+$|M_1M|=k|MM_2|$ is $S\setminus L$. For $M\in C$ one must take $A=M$.
+
+The least number of fixed starting points on $C$ needed to obtain
+every $M\in S\setminus(C\cup L)$ is
+\begin{equation}\label{count}
+ \begin{cases}
+  2 & D<\sqrt{3}R/2,\\
+  3 & \sqrt{3}R/2\le D\le R,\\
+  d & D>R.
+ \end{cases}
+\end{equation}
+\end{theorem}
+
+\section{Which lines are excluded?}
+
+The candidate sphere has a classical interpretation. Away from $C$,
+the signed powers of $M$ with respect to the two spheres are in ratio
+$-k$, by cancelling the common directed factor $MA$ in the two secant
+products. See Coolidge \cite[Ch.~V, Theorem~53, p.~244]{cool} for the
+coaxal sphere and Akopyan and Zaslavsky
+\cite[\S2.4, proof of Theorem~2.12, pp.~62--63]{az} for the secant
+argument. Protassov \cite[Lemma~1, p.~9, and solution of Problem~3, p.~10]{prot}
+describes the spherical construction through a fixed common point with
+directed ratio $m=-k$. Cancelling $MA$ leaves the case $M=A$ to consider.
+
+For unrestricted lines in three dimensions, \texttt{aghilliotti}
+\cite{ag} determines exactly which poles occur when the second intersections
+are distinct, both allowing and forbidding tangencies. In a real inner
+product space, \texttt{NOELOO6} \cite{no} recovers each $M\in S$ other
+than a fixed $A$ using $AM$, allowing zero or equal second parameters.
+We need a choice of $A$ that avoids both tangencies and coplanarity.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Take the center of $C$ as origin and write the ambient space as
+$\mathbb R^{d-1}\times\mathbb R$, with $C$ in $z=0$ and $L$ vertical.
+Indeed, subtracting the sphere equations gives a hyperplane perpendicular
+to $O_1O_2$, and the projections of the centers onto it coincide.
+Write $r>0$ for the radius of $C$, $O_i=(0,c_i)$ and
+$c=(c_1+kc_2)/(1+k)$. Then $O=(0,c)$ and $R^2=r^2+c^2$, independently of $B$.
+
+\smallskip\noindent\textit{Second intersections.}
+We use the line parameters of \cite{ag,no}. Subtracting the squared
+distances of $A+tu$ and $A$ from $O_i$ gives
+$t(t|u|^2-2u\cdot(O_i-A))$ for $u\ne0$. Thus the second parameters
+$t_i$ and the division parameter $t$ are
+\begin{equation}\label{roots}
+ t_i=\frac{2u\cdot(O_i-A)}{|u|^2},\qquad
+ t=\frac{t_1+kt_2}{1+k}=\frac{2u\cdot(O-A)}{|u|^2}.
+\end{equation}
+The first two parameters must be nonzero and unequal. They differ
+exactly when $u$ has nonzero vertical component, since $c_1\ne c_2$.
+The positive weights give the required internal division. The last
+expression is the second root for $S$, so $M=A+tu$ belongs to $S$
+even when $t=0$. Skewness excludes $L$.
+
+\smallskip\noindent\textit{Targets on the common section.}
+If $M\in C$ and $M\ne A$, the entire line $AM$ is horizontal,
+forcing $t_1=t_2$. To realize $M=A=(ra,0)$, with $a$ a horizontal unit
+vector, choose a horizontal unit vector $b$ perpendicular to $a$ and set
+\[
+ u=(ca+rb,r).
+\]
+Up to scale, the direction in \cite[lines 229--265]{ag} is $(ca,r)$. Adding $(rb,0)$ takes the line out of the plane through $A$ and $L$,
+so the line is skew to $L$. Now $u\cdot(O_i-A)=r(c_i-c)$.
+These numbers have opposite signs because $c$ lies strictly between
+the two heights, and their weighted mean is zero. Thus $M=A$ lies
+strictly between two genuine second intersections.
+
+\smallskip\noindent\textit{Targets off the common section and the axis.}
+As $S$ meets $z=0$ exactly in $C$, write $M=(\rho n,z)\in S$ with $|n|=1$, $\rho>0$ and $z\ne0$.
+For $A=(ra,0)$, $|a|=1$, the only candidate line has direction
+$u=M-A$. The equation $|M-O|^2=|A-O|^2$ gives
+$2u\cdot(O-A)=|u|^2$, hence $t=1$ in \eqref{roots}.
+The two roots $t_i$ differ since $z\ne0$.
+The plane through $L$ and $M$ contains $A$ precisely when $a=\pm n$.
+Moreover $u\cdot(O_i-A)=r^2+c_i z-r\rho\,a\cdot n$.
+Consequently the complete list of exclusions is
+\begin{equation}\label{bad}
+ a=\pm n\qquad\text{or}\qquad
+ a\cdot n=q_i(z):=\frac{r^2+c_i z}{r\rho}\quad (i=1,2).
+\end{equation}
+Here $\rho=\sqrt{R^2-(z-c)^2}$. The tangency condition in
+\eqref{bad} also occurs in \cite{ag}. To choose $A$ in advance,
+observe that at most one of the two hyperplanes
+$a\cdot n=q_i(z)$ can meet the horizontal unit sphere. Indeed
+$\rho^2+z^2=r^2+2cz$ gives
+\[
+ \frac{q_1(z)+kq_2(z)}{1+k}
+ =\frac{r^2+\rho^2+z^2}{2r\rho}
+ =1+\frac{(r-\rho)^2+z^2}{2r\rho}>1 .
+\]
+
+In three dimensions at most four starting points are therefore excluded.
+In each dimension $d\ge3$, two different projections strictly between $-1$ and $1$
+are available since $d-1\ge2$, and at least one works. This proves the
+locus assertion.
+
+\medskip\noindent\textit{Which tangencies occur?}
+For $0<p<1$, some $q_i$ takes the value $p$ at a nonzero height with $\rho>0$ if and only if
+\begin{equation}\label{level}
+ D^2\ge R^2(1-p^2).
+\end{equation}
+Indeed, $q_i(0)=1$ and the minimum of $r^2+c_i z-pr\rho$ on the right
+semicircle $\rho^2+(z-c)^2=R^2$ is
+\[
+ r^2+c_i c-R\sqrt{c_i^2+p^2r^2}.
+\]
+Cauchy--Schwarz gives this minimum at
+$(\rho,z-c)=R(pr,-c_i)/\sqrt{c_i^2+p^2r^2}$, where $\rho>0$. The identity
+\[
+ (r^2+c_i c)^2-R^2(c_i^2+p^2r^2)
+ =r^2\bigl((1-p^2)R^2-(c_i-c)^2\bigr)
+\]
+shows that the minimum is positive exactly when
+$(c_i-c)^2<(1-p^2)R^2$. In that case $r^2+c_i c=R^2+c(c_i-c)>0$,
+so the sign is preserved on squaring. A nonpositive minimum gives
+the required height by continuity from $z=0$, proving \eqref{level}.
+
+For $p=0$ the endpoint matters. The linear numerator has a zero in
+$c-R<z<c+R$ exactly when $r^2+c_i c<R|c_i|$, since its value at zero
+is positive. Since $r^2+c_i c+R|c_i|=r^2+|c_i|R+c_i c>0$, the identity
+at $p=0$ makes this equivalent to $|c_i-c|>R$.
+Thus a zero level occurs exactly when $D>R$.
+
+\smallskip\noindent\textit{All pairs.}
+One starting point always fails for $n=a$, as does an antipodal pair.
+For unit vectors $a,b$ with $-1<s=a\cdot b<1$, set
+\[
+ P(s)=\max\left\{|s|,\sqrt{(1+s)/2}\right\}.
+\]
+If $n=\pm a$ or $\pm b$, the remaining projection is at most $|s|$.
+Otherwise simultaneous failure requires a common projection, at most
+$|a+b|/2=\sqrt{(1+s)/2}$. Both upper bounds are attained, by an
+appropriate sign of $a$ and by $n=(a+b)/|a+b|$, respectively.
+Thus if \eqref{level} holds for $p=P(s)$ there is a target for which
+both starts fail. If it fails, both $q_i$ stay above $P(s)$ by continuity
+from height zero. Hence the pair covers all targets off $C$ and $L$
+exactly when
+\begin{equation}\label{pair}
+ D^2<R^2\min\{1-s^2,(1-s)/2\}.
+\end{equation}
+For $s\le-1/2$ the first term is at most $3/4$, and for $s\ge-1/2$
+the second is at most $3/4$. The maximum of the minimum occurs
+only at $s=-1/2$, an angle of $120^\circ$.
+
+\smallskip\noindent\textit{Larger sets.}
+For $2\le j\le d-1$ take orthonormal horizontal vectors $e_1,\ldots,e_j$.
+Use these and one more unit vector
+\[
+ v=-\frac{e_1+2e_2+\cdots+je_j}{\sqrt{1^2+2^2+\cdots+j^2}}
+\]
+as the directions of $j+1$ starting points. If $n$ is parallel to a
+chosen vector, the others have at least two different projections strictly
+between $-1$ and $1$. For $n=\pm e_i$ compare $v$ with another basis
+vector, and for $n=\pm v$ compare $e_1$ and $e_2$. Otherwise failure of
+all starts requires all projections to coincide. The positive linear
+relation among the vectors forces this common projection to be zero.
+When $D\le R$ this is impossible by the zero-level test, so $j=2$
+suffices. For arbitrary $D$ take $j=d-1$, since no unit $n$ is
+orthogonal to the entire basis.
+
+Finally suppose $D>R$. Given between two and $d-1$ distinct starting
+directions, their differences from the first span a space of dimension
+at most $d-2$. Choose a perpendicular horizontal unit vector $n$.
+All projections agree, and changing the sign of $n$ gives a common
+value $p\ge0$. Distinctness forces $p<1$. By \eqref{level} or the
+zero-level test there is a height with $q_i(z)=p$, excluding every
+chosen start. This proves \eqref{count}.
+\end{proof}
+
+\begin{corollary}\label{uniform}
+Let two spheres in $\mathbb R^d$, $d\ge3$, with distinct centers $O_1,O_2$
+meet in a $(d-2)$-sphere $C$ of positive radius. Write $\ell=|O_1O_2|$ and let $b$ be the smaller
+of the two original radii. For each $k>0$ let $S_k$ be the sphere
+through $C$ centered at $(O_1+kO_2)/(1+k)$. Choose starts on $C$
+before $k$ is specified. For every $k>0$, each $M\in S_k$ off $C$
+and the axis $O_1O_2$ must lie between the distinct new intersections
+$M_1,M_2$ with the respective spheres on a line through a chosen
+start skew to the axis, with $|M_1M|=k|MM_2|$. The minimum number of starts is
+two if $\ell\le\sqrt3 b/2$, three if $\sqrt3 b/2<\ell\le b$, and $d$
+if $\ell>b$.
+\end{corollary}
+
+\begin{proof}
+In the coordinates of Theorem~\ref{main}, $c$ runs over the open
+interval between $c_1$ and $c_2$. For $\lambda=\sqrt3/2$ or $1$,
+\[
+ D^2-\lambda^2R^2=\max_i\{(c_i-c)^2-\lambda^2(r^2+c^2)\}.
+\]
+Each quadratic is convex, and strictly convex for $\lambda<1$.
+The larger endpoint value of the maximum is $\ell^2-\lambda^2 b^2$.
+If this is positive, it stays positive near that endpoint. Otherwise the
+maximum is nonpositive throughout, strictly negative in the interior
+for $\lambda<1$. Thus \eqref{count} gives the stated lower bounds.
+The pair at $120^\circ$ and the constructions with $j=2$ and $j=d-1$
+are independent of $k$, giving the matching upper bounds.
+\end{proof}
+
+\paragraph{The unrestricted question.}
+The conjecture preceding the skew question in Open Problem~9.2 concerns inclusion of the
+sphere outside $C$ when coplanar lines are also admitted. In three dimensions with $A,M_1,M_2$ pairwise distinct, \texttt{aghilliotti} \cite[lines 185--189 and 300--309]{ag}
+gives the exact correction. In the coordinates above a pole of height
+$z$ occurs precisely when both $r^2+c_i z$ are nonzero. For example,
+$r=k=1$ and $c_1=-1$, $c_2=1$ exclude both poles even without skewness.
+The ellipse and ellipsoid questions in 9.1 and 9.3 concern different surfaces.
+
+\paragraph{Formal scope.}
+The Lean theorem \href{https://github.com/the-omega-institute/trureturing/blob/a1b79e5945107b9deb85cd87ba2923225970d75b/D5/S3/Geometry/Metric/SmarandacheSkewSphereLocus.lean\#L517-L570}{\texttt{SmarandacheSkewSphereLocus.result}}
+proves the locus equality in Theorem~\ref{main} for $d=3$. Two distinct
+common points certify the nondegenerate circle. The higher-dimensional
+extension, the necessity of $A=M$ on $C$, the tests for individual
+starts and pairs, the minimum in \eqref{count} and Corollary~\ref{uniform}
+have written proofs above.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{sm} F.~Smarandache,
+\emph{Nine Solved and Nine Open Problems in Elementary Geometry},
+\href{https://arxiv.org/pdf/1003.2153v4\#page=11}{arXiv:1003.2153v4}
+(5 April 2010), Open Problem~9.2, PDF p.~11.
+\bibitem{cool} J.~L. Coolidge,
+\href{https://archive.org/details/treatiseoncircle00cooluoft/page/244/mode/1up}{\emph{A Treatise on the Circle and the Sphere}},
+Clarendon Press, 1916, Ch.~V, Theorem~53, p.~244.
+\bibitem{az} A.~V. Akopyan and A.~A. Zaslavsky,
+\href{https://users.mccme.ru/akopyan/papers/Akopyan,\%20Zaslavsky,\%20Geom\%20Prop\%202011.pdf\#page=62}{{\cyrillic Геометрические свойства кривых второго порядка}},
+2nd ed., MCCME, 2011, \S2.4, pp.~62--63, ISBN 978-5-94057-732-4.
+\bibitem{prot} V.~Protassov,
+\href{https://web.archive.org/web/20260214192237id_/https://kvant.mccme.ru/pdf/2017/2017-12.pdf\#page=11}{{\cyrillic Выход в пространство-2}},
+\emph{Kvant}, no.~12 (2017), pp.~7--11, esp.~9--10.
+\bibitem{ag} \texttt{aghilliotti},
+\href{https://github.com/Okidoki9903/unsolved-science/blob/4c6c62a0f014d8d12c291ba3cb141cb03a51bc3f/submissions/solutions/ARXM-30156/artifacts/aghilliotti-smarandache-sphere-locus/SphereLocus.lean\#L185-L189}{\texttt{SphereLocus.lean}}
+(30 November 2026), \texttt{SmarandacheSphere.locus\_iff},
+lines 30--46, 57--61, 78--84, 119--123 and 185--309.
+\bibitem{no} \texttt{NOELOO6},
+\href{https://github.com/Okidoki9903/unsolved-science/blob/53c7e5917839fecb6acd553e04f425a11af8b086/submissions/solutions/FORM-20339/artifacts/noeloo6-elementary-geometry-open-problems/ElementaryGeometryOpenProblems.lean\#L928-L1002}{\texttt{ElementaryGeometryOpenProblems.lean}}
+(2 December 2026), \texttt{open\_problem\_9\_2\_sphere\_locus},
+lines 928--1002.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

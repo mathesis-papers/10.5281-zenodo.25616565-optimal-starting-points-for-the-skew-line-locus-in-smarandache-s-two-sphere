@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:smarandache-skew-sphere-locus:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "a1b79e5945107b9deb85cd87ba2923225970d75b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/a1b79e5945107b9deb85cd87ba2923225970d75b/D5/S3/Geometry/Metric/SmarandacheSkewSphereLocus.lean"
+      },
+      "lineage": "collected:smarandache-skew-sphere-locus:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "smarandache-skew-sphere-locus",
+      "scope": "in_scope",
+      "statement": "In Euclidean space of dimension $d\\ge3$, let two spheres with distinct\ncenters $O_1,O_2$ intersect in a $(d-2)$-sphere $C$ of positive radius.\nFor $k>0$ put\n\\[\n O=\\frac{O_1+kO_2}{1+k},\\qquad R=|OB|\\quad(B\\in C),\\qquad\n D=\\max_{i=1,2}|OO_i|.\n\\]\nLet $S$ be the sphere of center $O$ and radius $R$, and $L$ the line of\ncenters. From $A\\in C$ draw a line skew to $L$ meeting the spheres\nagain at $M_1,M_2$, respectively, with $A,M_1,M_2$ pairwise distinct.\nThe locus of the internal division point $M$ satisfying\n$|M_1M|=k|MM_2|$ is $S\\setminus L$. For $M\\in C$ one must take $A=M$.\n\nThe least number of fixed starting points on $C$ needed to obtain\nevery $M\\in S\\setminus(C\\cup L)$ is\n\\begin{equation}\n \\begin{cases}\n  2 & D<\\sqrt{3}R/2,\\\\\n  3 & \\sqrt{3}R/2\\le D\\le R,\\\\\n  d & D>R.\n \\end{cases}\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Optimal starting points for the skew-line locus in Smarandache's two-sphere problem",
+      "toolchain": null,
+      "version": 1,
+      "work": "smarandache-skew-sphere-locus"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:smarandache-skew-sphere-locus:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "a1b79e5945107b9deb85cd87ba2923225970d75b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/a1b79e5945107b9deb85cd87ba2923225970d75b/D5/S3/Geometry/Metric/SmarandacheSkewSphereLocus.lean"
+      },
+      "lineage": "collected:smarandache-skew-sphere-locus:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "smarandache-skew-sphere-locus",
+      "scope": "in_scope",
+      "statement": "Let two spheres in $\\mathbb R^d$, $d\\ge3$, with distinct centers $O_1,O_2$\nmeet in a $(d-2)$-sphere $C$ of positive radius. Write $\\ell=|O_1O_2|$ and let $b$ be the smaller\nof the two original radii. For each $k>0$ let $S_k$ be the sphere\nthrough $C$ centered at $(O_1+kO_2)/(1+k)$. Choose starts on $C$\nbefore $k$ is specified. For every $k>0$, each $M\\in S_k$ off $C$\nand the axis $O_1O_2$ must lie between the distinct new intersections\n$M_1,M_2$ with the respective spheres on a line through a chosen\nstart skew to the axis, with $|M_1M|=k|MM_2|$. The minimum number of starts is\ntwo if $\\ell\\le\\sqrt3 b/2$, three if $\\sqrt3 b/2<\\ell\\le b$, and $d$\nif $\\ell>b$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Optimal starting points for the skew-line locus in Smarandache's two-sphere problem",
+      "toolchain": null,
+      "version": 1,
+      "work": "smarandache-skew-sphere-locus"
+    }
+  ]
+}
